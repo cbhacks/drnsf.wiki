@@ -1,4 +1,3 @@
-# Building DRNSF with Visual Studio 2017 #
 This guide is intended to outline the most direct and straightforward
 process for setting up a Visual Studio 2017 solution for compiling or
 developing DRNSF.
