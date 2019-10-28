@@ -27,8 +27,8 @@ the "Tools" menu from within Visual Studio.
 ## Step 2: Install Python 3 ##
 <https://www.python.org/downloads/>
 
- * x86 32-bit Python 3.6.5: <https://www.python.org/ftp/python/3.6.5/python-3.6.5.exe>
- * x86 64-bit Python 3.6.5: <https://www.python.org/ftp/python/3.6.5/python-3.6.5-amd64.exe>
+ * x86 32-bit Python 3.8.0: <https://www.python.org/ftp/python/3.8.0/python-3.8.0.exe>
+ * x86 64-bit Python 3.8.0: <https://www.python.org/ftp/python/3.8.0/python-3.8.0-amd64.exe>
 
 There are two major versions of Python offered from the main download
 page on the Python website: 2.x.x and 3.x.x.
@@ -39,11 +39,11 @@ link.
 ## Step 3: Install CMake ##
 <https://cmake.org/download/>
 
- * x86 32-bit CMake 3.11.1: <https://cmake.org/files/v3.11/cmake-3.11.1-win32-x86.msi>
- * x86 64-bit CMake 3.11.1: <https://cmake.org/files/v3.11/cmake-3.11.1-win64-x64.msi>
+ * x86 32-bit CMake 3.15.4: <https://github.com/Kitware/CMake/releases/download/v3.15.4/cmake-3.15.4-win32-x86.msi>
+ * x86 64-bit CMake 3.15.4: <https://github.com/Kitware/CMake/releases/download/v3.15.4/cmake-3.15.4-win64-x64.msi>
 
 You can download an installer from the above link. DRNSF requires
-version 3.8 or later.
+version 3.12 or later.
 
 ## Step 4: Obtain the DRNSF source code ##
 There are two primary methods for retrieving the DRNSF source code.
