@@ -2,7 +2,7 @@ Hello, welcome to the DRNSF wiki. These pages are intended to provide some gener
 
 As with DRNSF itself, these pages are still in early development.
 
-For more in-depth information on the technical specifics of Crash Bandicoot, see the [Crash Hacking Wikia](http://crash-hacking.wikia.com/).
+For more in-depth information on the technical specifics of Crash Bandicoot, see the [Crash Hacking Wiki](https://wiki.cbhacks.com/).
 
 ## Build Guides ##
 Tutorials for building DRNSF from source:
